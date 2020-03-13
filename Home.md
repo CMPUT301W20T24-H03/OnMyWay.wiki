@@ -2,7 +2,7 @@
 
 
 ## Special Terminology
-- **User:** Drivers or riders using the app to either request rides or offer rides
+- **User:** Drivers or riders using the app to either offer rides or request rides, respectfully
 - **Driver:** A user that offers rides with their own car and gets money for each completed ride in the form of QR-bucks
 - **Rider:** A user that requests rides from location A to location B and pays the driver in QR-bucks
 - **QR-bucks:** A method of payment so that rider can pay for the service
